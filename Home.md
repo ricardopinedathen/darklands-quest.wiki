@@ -4,6 +4,8 @@ DarkLand Quest was created by Alberto Pineda and is maintained by Ricardo Pineda
 
 DarkLand Quest allows you to open your DarkLands save files and see:
 
+![](https://darklands.blob.core.windows.net/images/screenshot.png)
+
 * Your current location on the map and your reputation
 * Your current florins
 * All the active quests, including the location where you have to go and where to return to
